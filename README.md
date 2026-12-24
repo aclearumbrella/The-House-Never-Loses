@@ -15,6 +15,6 @@ A silly, loud, free-to-play idle casino tycoon where you play as the house—bui
 - **Content notice:** 18+ entertainment only. Uses virtual currency exclusively—no real-money gambling or cash payouts.
 
 ## License
-© 2026 A Clear Umbrella and Dispositus. All rights reserved.
+© 2026 A Clear Umbrella and Noobie.org. All rights reserved.
 
 Built with [Godot Engine](https://godotengine.org/license) (MIT License).
